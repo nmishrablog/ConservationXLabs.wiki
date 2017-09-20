@@ -1,8 +1,8 @@
 Design Research for Prototyping, Incubation, and Acceleration
 
-Sourcing Innovations Edit
-Prototyping Innovations Edit
-Incubating Innovations Edit
-Acceleration and Scale Edit
-Fund Models & Conservation Finance
+*  [ Ways to Source, Prototype, Incubate, and Accelerate Innovations](https://github.com/nmishrablog/ConservationXLabs/wiki/Ways-to-Source,-Prototype,-Incubate,-and-Accelerate-Innovations)
+*  [Sourcing Innovations](https://github.com/nmishrablog/ConservationXLabs/wiki/Sourcing-Innovations)
+*  [Prototyping Innovations](https://github.com/nmishrablog/ConservationXLabs/wiki/Prototyping-Innovations)
+*  [Incubating Innovations](https://github.com/nmishrablog/ConservationXLabs/wiki/Incubating-Innovations)
+*  [Acceleration and Scale](https://github.com/nmishrablog/ConservationXLabs/wiki/Acceleration-and-Scale)
 
